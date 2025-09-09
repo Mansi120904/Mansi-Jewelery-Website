@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - My Website</title>
+  <link rel="stylesheet" href="style.css">
+    <style>
+    /* Inline CSS just for background image */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url("C:\Users\Mansi\OneDrive\Desktop\Mansi_webcart internship remote ahmedabad projects\Mansi_ Responsive Website Development\3.jpeg") no-repeat center center fixed;
+      background-size: cover;   /* make it cover full screen */
+    }
+
+    /* Optional: add a dark overlay to make text stand out */
+    .overlay {
+      background: rgba(0, 0, 0, 0.5); /* transparent black */
+      min-height: 100vh;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">MySite</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <span class="hamburger" onclick="toggleMenu()">☰</span>
+    </nav>
+  </header>
+  <section class="hero">
+    <h1>Welcome to My Website</h1>
+    <p>Your tagline goes here</p>
+    <a href="about.html" class="btn">Learn More</a>
+  </section>
+  <section class="services">
+    <h2>Our Services</h2>
+    <div class="service-container">
+      <div class="card">Web Design</div>
+      <div class="card">Development</div>
+      <div class="card">SEO</div>
+    </div>
+  </section>
+  <section class="features">
+    <h2>Features</h2>
+    <p>Fast, responsive, and modern websites built from scratch.</p>
+  </section>
+  <section class="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-container">
+      <img src="C:\Users\Mansi\OneDrive\Desktop\Mansi_webcart internship remote ahmedabad projects\Mansi_ Responsive Website Development\1.jpeg" alt="Sample 1">
+      <img src="C:\Users\Mansi\OneDrive\Desktop\Mansi_webcart internship remote ahmedabad projects\Mansi_ Responsive Website Development\2.jpeg" alt="Sample 2">
+      <img src="C:\Users\Mansi\OneDrive\Desktop\Mansi_webcart internship remote ahmedabad projects\Mansi_ Responsive Website Development\3.jpeg" alt="Sample 3">
+    </div>
+  </section>
+  <footer>
+    <p>&copy; 2025 MySite | All rights reserved</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
